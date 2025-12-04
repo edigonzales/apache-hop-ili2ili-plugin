@@ -1,1 +1,1 @@
-# apache-hop-ili2ili-plugin
+# apache-hop-interlis-transformer-plugin
